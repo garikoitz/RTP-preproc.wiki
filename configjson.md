@@ -2,6 +2,7 @@
 
 The config.json file controls everything the container will do.
 
+**TODO**: Mengxing, can you sort them by the order of operation in the run file? it will be easier to explain the steps I guess...
 
 
 ## Fields
