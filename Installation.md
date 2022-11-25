@@ -5,7 +5,7 @@ There are four ways to run (and hence install) RTP-preproc:
 ## Docker container
 * Install a docker client in your machine
 * Launch the command: `docker pull garikoitz/rtppreproc:useHereTheLatestVersion`.
-* We tested in Linux and macos [Notes about Docker in Windows: (Mengxing please edit this)]
+* We tested in Linux and macOS. 
 
 ## Singularity
 Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity.
