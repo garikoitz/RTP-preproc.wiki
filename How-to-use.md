@@ -60,8 +60,7 @@ input folder should contain the following folders:
   - __Notes__:*{}*
 
 
-
-This is an example for Docker container:
+With the input organized in the correct way, running the preprocessing pipeline on Docker:
 ```
 docker run --rm -ti \
     -v </path/to/input/>:/flywheel/v0/input/ \
@@ -70,7 +69,8 @@ docker run --rm -ti \
     garikoitz/rtppreproc:<version-tag>
 ```
 
-This is an example for Singularity container:
+or Singularity:
+
 ```
 singularity run -e --no-home \
     --bind /scratch:/scratch \
