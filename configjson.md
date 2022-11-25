@@ -2,9 +2,6 @@
 
 The config.json file controls everything the container will do.
 
-**TODO**: Mengxing, can you sort them by the order of operation in the run file? it will be easier to explain the steps I guess...
-
-
 ## Fields
 * **acqd:** acquisition phase encoding direction
 * **denoise:** perform a principal component analysis (PCA) based denoising of the data (Veraart et al. 2016; Veraart, Fieremans, and Novikov 2016)
