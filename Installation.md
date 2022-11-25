@@ -16,7 +16,7 @@ What we usually do to create singularity images is:
 * Module add `<latest singularity version>` (check writing `module avail` in the command line)
 * `$ mkdir path/to/where/you/want/to/store/your_singularity_images`
 * `$ cd path/to/where/you/want/to/store/your_singularity_images`
-* `$ singularity ./nameOfContainer_versionOfContainer.sif docker://garikoitz/nameOfContainer:versionOfContainer`
+* `$ singularity ./rtppreproc_<version>.sif docker://garikoitz/rtppreproc:<version>`
 
 ## As part of the Flywheel platform
 * Requires a paid Flywheel account, usually provided by your institution.
