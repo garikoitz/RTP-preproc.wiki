@@ -60,6 +60,7 @@ input folder should contain the following folders:
   - __Notes__:*{}*
 
 
+### Running
 With the input organized in the correct way, running the preprocessing pipeline on Docker:
 ```
 docker run --rm -ti \
