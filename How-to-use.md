@@ -77,5 +77,6 @@ singularity run -e --no-home \
     --bind /scratch:/scratch \
     --bind </path/to/input/>:/flywheel/v0/input/:ro \
     --bind </path/for/output/>:/flywheel/v0/output \
-    --bind </path/for/example_config.json>:/flywheel/v0/config.json
+    --bind </path/for/example_config.json>:/flywheel/v0/config.json \
+    rtppreproc_<version>.sif
 ```
